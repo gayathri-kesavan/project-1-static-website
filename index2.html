@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My First Static Website</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      .container {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(114, 114, 234);
+      }
+
+      .card {
+        background-color: rgb(187, 218, 246);
+        padding: 45px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(19, 19, 18, 0.1);
+      }
+
+      h1 {
+        margin-bottom: 10px;
+        color: #434242;
+      }
+
+      p {
+        color: #5a5959;
+        margin-bottom: 20px;
+      }
+
+      button {
+        padding: 10px 20px;
+        border: none;
+        background-color: #2b6cb1;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #5ea4e9;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1>Welcome</h1>
+        <p>This is my first static website hosted on AWS S3</p>
+        <a href="about.html"><button>Get Started</button></a>
+      </div>
+    </div>
+  </body>
+</html>
